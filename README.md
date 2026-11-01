@@ -6,8 +6,8 @@
 
 <p align="center">
   Plataforma web de gestão para redes de lojas integrada ao ERP <b>Winthor</b>:
-  pedidos, devoluções, transferências, inventário, metas, preços, etiquetas, faturamento automático e WhatsApp
-  em um só sistema, para todas as filiais.
+  pedidos, frente de caixa com NFC-e, PIX, devoluções, transferências, inventário, metas, preços, etiquetas,
+  faturamento automático, WhatsApp e e-mail em um só sistema, para todas as filiais.
 </p>
 
 ---
@@ -24,7 +24,9 @@
 - **Automação**: faturamento de pedidos, ajuste de estoque e avisos por WhatsApp rodam sozinhos, configurados por
   filial.
 - **Seguro**: sessão com expiração por inatividade, acesso por perfil e por rotina, terminais públicos com link
-  próprio, histórico de operações, auditoria dos logins e bloqueio de IP.
+  próprio, histórico de operações, auditoria dos logins e bloqueio de IP; política de privacidade conforme a LGPD.
+- **Acessível**: telas no padrão WCAG 2.1 AA (contraste, zoom, leitores de tela e alvos de toque no celular), com o
+  botão **?** de ajuda em todas as telas.
 
 ---
 
@@ -42,6 +44,7 @@
 | **Consulta de preço** | Terminais nas lojas com leitor de código de barras, preço por loja e propagandas em tela cheia |
 | **Relatórios** | Vendas e faturamento por filial, supervisor e vendedor; relatório de metas; PIX |
 | **WhatsApp** | Conexão das contas e disparos automáticos de mensagens |
+| **Frente de caixa** | Caixa no navegador com as teclas da rotina 2075, NFC-e própria e envio do cupom ao cliente por e-mail ou WhatsApp |
 | **PIX** | Cobrança PIX com QR Code, baixa automática de títulos, devolução com aprovação e integração com o caixa |
 | **Integrações** | OTO CRM: envio diário das vendas e cadastros ao CRM, com histórico e recuperação de dias perdidos |
 | **Hub de integração** *(em elaboração)* | Integração do Winthor com marketplaces e hubs de e-commerce |
@@ -50,17 +53,51 @@
 
 ## Telas
 
-> Capturas feitas em ambiente de homologação. Os dados de clientes e valores aparecem desfocados de propósito.
+> Capturas feitas em ambiente de homologação (atualizadas em novembro de 2026). Os dados de clientes, pessoais e
+> valores aparecem desfocados de propósito.
 
 ### Acesso
 
-Login com o usuário e a senha do Winthor.
+Login com o usuário e a senha do Winthor, no computador ou no celular.
 
-![Login](telas/27-login.jpg)
+<table>
+  <tr>
+    <td width="72%"><b>Computador</b><br><img src="telas/27-login.jpg" alt="Login no computador"></td>
+    <td width="28%"><b>Celular</b><br><img src="telas/70-celular-login.jpg" alt="Login no celular"></td>
+  </tr>
+</table>
+
+**Meu Perfil**: cada funcionário mantém os próprios dados pessoais, contato, endereço, documentos, banco e chave PIX.
+
+<table>
+  <tr>
+    <td width="72%"><b>Computador</b><br><img src="telas/28-meu-perfil.jpg" alt="Meu Perfil no computador"></td>
+    <td width="28%"><b>Celular</b><br><img src="telas/76-celular-meu-perfil.jpg" alt="Meu Perfil no celular"></td>
+  </tr>
+</table>
 
 ### Painel inicial
 
-![Dashboard](telas/01-dashboard.jpg)
+<table>
+  <tr>
+    <td width="72%"><b>Computador</b><br><img src="telas/01-dashboard.jpg" alt="Dashboard no computador"></td>
+    <td width="28%"><b>Celular</b><br><img src="telas/71-celular-dashboard.jpg" alt="Dashboard no celular"></td>
+  </tr>
+</table>
+
+### No celular
+
+As mesmas telas se ajustam ao celular, sem rolagem lateral: menu lateral, campos em uma coluna, botões na largura
+da tela e o **?** de ajuda no canto do título. O WINAI pode ser instalado como aplicativo pelo navegador.
+
+<table>
+  <tr>
+    <td width="25%"><b>Menu</b><br><img src="telas/72-celular-menu.jpg" alt="Menu no celular"></td>
+    <td width="25%"><b>Novo pedido</b><br><img src="telas/73-celular-novo-pedido.jpg" alt="Novo pedido no celular"></td>
+    <td width="25%"><b>Pesquisar pedidos</b><br><img src="telas/74-celular-pesquisar-pedidos.jpg" alt="Pesquisar pedidos no celular"></td>
+    <td width="25%"><b>Frente de caixa</b><br><img src="telas/75-celular-frente-caixa.jpg" alt="Frente de caixa no celular"></td>
+  </tr>
+</table>
 
 ### Pedidos
 
@@ -277,11 +314,13 @@ Caixa no navegador com a mesma lógica da rotina 2075 do Winthor, para o operado
   cadastro do Winthor (tributação, IBS/CBS da reforma), número na série do caixa, DANFE de 80 mm, cancelamento pelo
   fiscal com motivo (cancela também a venda e o pedido), contingência offline quando a SEFAZ não responde e catálogo
   das rejeições com a orientação de correção.
-- **Cupom para o cliente** por e-mail (espelho dos itens e DANFE anexado) ou WhatsApp (link de consulta da NFC-e, com o
-  aceite do cliente), a partir das vendas pagas; servidor de e-mail e modelos das mensagens na tela Configurações, e
-  cada envio fica registrado.
+- **Cupom para o cliente** por e-mail (espelho dos itens com o DANFE em PDF e o XML da nota anexados) ou WhatsApp (link
+  de consulta da NFC-e, com o aceite do cliente), a partir das vendas pagas. Se o cupom for cancelado, quem o recebeu
+  é avisado pelos mesmos canais. Servidor de e-mail de cada filial (o mesmo do Winthor ou ajustado no WINAI) e modelos
+  das mensagens na tela Configurações; cada envio fica registrado.
 
-Em andamento: piloto da NFC-e em produção, PIX com QR Code no caixa e importação de orçamentos.
+Próximos passos: piloto da NFC-e em produção, formas de pagamento e faturamento da venda do caixa no Winthor, TEF
+(cartão no pinpad) e importação de orçamentos.
 
 <table>
   <tr>
