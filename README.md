@@ -379,7 +379,7 @@ ao lado do OTO CRM) e as rotinas de sincronização estão em desenvolvimento.
 
 ## Tecnologia
 
-Aplicação web em **Java 21** com **Spring Boot**, telas em **Jakarta Faces** com **PrimeFaces**, banco **Oracle**
+Aplicação web em **Java 25 LTS** com **Spring Boot**, telas em **Jakarta Faces** com **PrimeFaces**, banco **Oracle**
 (o mesmo do Winthor) e implantação em **Apache Tomcat**. A estrutura do banco é versionada com **Flyway** e a
 aplicação tem testes automatizados que rodam a cada versão gerada.
 
