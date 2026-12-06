@@ -27,6 +27,8 @@
   próprio, histórico de operações, auditoria dos logins e bloqueio de IP; política de privacidade conforme a LGPD.
 - **Acessível**: telas no padrão WCAG 2.1 AA (contraste, zoom, leitores de tela e alvos de toque no celular), com o
   botão **?** de ajuda em todas as telas.
+- **Tema claro ou escuro**: segue a preferência do sistema do usuário e pode ser trocado a qualquer momento pelo
+  botão no topo.
 
 ---
 
@@ -42,18 +44,19 @@
 | **Metas** | Cadastro e configuração de metas por vendedor, supervisor, gerente e comprador, com relatório de acompanhamento |
 | **Produtos e preços** | Consulta de produtos, política de preço fixo, emissão de etiquetas (impressoras Zebra ou a impressora do navegador) com oferta De/Por |
 | **Consulta de preço** | Terminais nas lojas com leitor de código de barras, preço por loja e propagandas em tela cheia |
-| **Relatórios** | Vendas e faturamento por filial, supervisor e vendedor; relatório de metas; PIX |
+| **Relatórios** | Vendas e faturamento por filial, supervisor e vendedor; relatório de metas por gerente, supervisor ou vendedor; PIX; exportação em PDF, Excel e CSV com o cabeçalho da filial |
 | **WhatsApp** | Conexão das contas e disparos automáticos de mensagens |
 | **Frente de caixa** | Caixa no navegador com as teclas da rotina 2075, NFC-e própria e envio do cupom ao cliente por e-mail ou WhatsApp |
 | **PIX** | Cobrança PIX com QR Code, baixa automática de títulos, devolução com aprovação e integração com o caixa |
-| **Integrações** | OTO CRM: envio diário das vendas e cadastros ao CRM, com histórico e recuperação de dias perdidos |
+| **Integrações** | OTO CRM: envio diário das vendas e cadastros ao CRM, com histórico e recuperação de dias perdidos. DataCrazy CRM: leads por CPF/CNPJ, negócios com os itens do pedido e vendas vinculadas ao atendente |
+| **Sugestões e melhorias** | Canal aberto a todos os usuários para enviar ideias e problemas, com triagem pelo administrador |
 | **Hub de integração** *(em elaboração)* | Integração do Winthor com marketplaces e hubs de e-commerce |
 
 ---
 
 ## Telas
 
-> Capturas feitas em ambiente de homologação (atualizadas em novembro de 2026). Os dados de clientes, pessoais e
+> Capturas feitas em ambiente de homologação (versão 7.1.0, atualizadas em dezembro de 2026). Os dados de clientes, pessoais e
 > valores aparecem desfocados de propósito.
 
 ### Acesso
