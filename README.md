@@ -56,7 +56,7 @@
 
 ## Telas
 
-> Capturas feitas em ambiente de homologação (versão 7.1.0, atualizadas em dezembro de 2026). Os dados de clientes, pessoais e
+> Capturas feitas em ambiente de homologação (versão 7.1.1, atualizadas em dezembro de 2026). Os dados de clientes, pessoais e
 > valores aparecem desfocados de propósito.
 
 ### Acesso
