@@ -44,7 +44,7 @@
 | **Metas** | Cadastro e configuração de metas por vendedor, supervisor, gerente e comprador, com relatório de acompanhamento |
 | **Produtos e preços** | Consulta de produtos, política de preço fixo, emissão de etiquetas (impressoras Zebra ou a impressora do navegador) com oferta De/Por |
 | **Consulta de preço** | Terminais nas lojas com leitor de código de barras, preço por loja e propagandas em tela cheia |
-| **Relatórios** | Vendas e faturamento por filial, supervisor e vendedor; relatório de metas por gerente, supervisor ou vendedor; PIX; exportação em PDF, Excel e CSV com o cabeçalho da filial |
+| **Relatórios** | Vendas e faturamento por filial, supervisor e vendedor; relatório de metas por gerente, supervisor ou vendedor; PIX; exportação em PDF (layout único em A4 retrato), Excel e CSV com o cabeçalho da filial |
 | **WhatsApp** | Conexão das contas e disparos automáticos de mensagens |
 | **Frente de caixa** | Caixa no navegador com as teclas da rotina 2075, NFC-e própria e envio do cupom ao cliente por e-mail ou WhatsApp |
 | **PIX** | Cobrança PIX com QR Code, baixa automática de títulos, devolução com aprovação e integração com o caixa |
@@ -56,7 +56,7 @@
 
 ## Telas
 
-> Capturas feitas em ambiente de homologação (versão 7.1.1, atualizadas em dezembro de 2026). Os dados de clientes, pessoais e
+> Capturas feitas em ambiente de homologação (versão 7.1.2, atualizadas em 10 de dezembro de 2026). Os dados de clientes, pessoais e
 > valores aparecem desfocados de propósito.
 
 ### Acesso
